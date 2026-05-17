@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(20, 20, 30, 0.6);
+}
+
+body {
+  @apply bg-slate-900 text-slate-100;
+  font-family: 'Plus Jakarta Sans', sans-serif; /* Modern, geometric font */
+  margin: 0;
+  overflow: hidden; /* Hide main window scrollbar */
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply backdrop-blur-xl bg-slate-900/40 border border-white/10 shadow-2xl;
+  }
+  
+  .glass-card {
+    @apply backdrop-blur-md bg-white/5 border border-white/5 shadow-lg hover:bg-white/10 transition-all duration-300;
+  }
+
+  /* Hide scrollbar but keep functionality */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+earthengine-api
+google-generativeai
+supabase
+python-dotenv
+httpx
+pydantic
+numpy
+google-auth
+groq
